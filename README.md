@@ -16,3 +16,7 @@ Then, run `sudo ./iembot* --keep` to begin installation.
 ### Notice:
 
 Please note, minimal AI assistance was used for this project. The entire project was NOT made by AI.
+
+
+# Todos:
+Make it use IRC of some sort, suggested by Daryl (IEM's owner)
